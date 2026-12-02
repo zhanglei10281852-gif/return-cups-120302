@@ -1,0 +1,170 @@
+{
+  "events": [
+    {
+      "receivedAt": 70,
+      "device": "M1",
+      "type": "issue",
+      "payload": {
+        "cup": "A7",
+        "lease": "D7",
+        "at": 68
+      }
+    },
+    {
+      "receivedAt": 71,
+      "device": "M1",
+      "type": "issue",
+      "payload": {
+        "cup": "A10",
+        "lease": "D10",
+        "at": 70
+      }
+    },
+    {
+      "receivedAt": 76,
+      "device": "M2",
+      "type": "issue",
+      "payload": {
+        "cup": "A8",
+        "lease": "D8",
+        "at": 74
+      }
+    },
+    {
+      "receivedAt": 98,
+      "device": "R1",
+      "type": "beam",
+      "payload": {
+        "slot": "k2",
+        "labels": [
+          "T3"
+        ],
+        "bodies": [
+          "c70",
+          "c82"
+        ],
+        "nested": true,
+        "at": 97
+      }
+    },
+    {
+      "receivedAt": 105,
+      "device": "R1",
+      "type": "deposit",
+      "payload": {
+        "slot": "k2",
+        "body": "c70",
+        "lease": "D7",
+        "at": 104
+      }
+    },
+    {
+      "receivedAt": 109,
+      "device": "R2",
+      "type": "deposit",
+      "payload": {
+        "slot": "k6",
+        "body": "c71",
+        "lease": "D8",
+        "at": 108
+      }
+    },
+    {
+      "receivedAt": 112,
+      "device": "R1",
+      "type": "deposit",
+      "payload": {
+        "slot": "k2",
+        "body": "c82",
+        "lease": "D10",
+        "at": 111,
+        "nestedRemaining": false
+      }
+    },
+    {
+      "receivedAt": 122,
+      "device": "cart",
+      "type": "sealed",
+      "payload": {
+        "cart": "C4",
+        "slotCups": {
+          "1": "c70",
+          "2": "c71",
+          "3": "c82"
+        },
+        "at": 119
+      }
+    },
+    {
+      "receivedAt": 128,
+      "device": "cash",
+      "type": "returned",
+      "payload": {
+        "lease": "D7",
+        "amountFen": 400,
+        "at": 126
+      }
+    },
+    {
+      "receivedAt": 136,
+      "device": "R1",
+      "type": "condition",
+      "payload": {
+        "slot": "k2",
+        "body": "c70",
+        "crack": true,
+        "at": 102
+      }
+    },
+    {
+      "receivedAt": 143,
+      "device": "L1",
+      "type": "received",
+      "payload": {
+        "cart": "C4",
+        "cells": [
+          1,
+          2,
+          3
+        ],
+        "at": 142
+      }
+    },
+    {
+      "receivedAt": 177,
+      "device": "L1",
+      "type": "washed",
+      "payload": {
+        "cart": "C4",
+        "cycle": "W9",
+        "cells": [
+          2,
+          3
+        ],
+        "from": 143,
+        "to": 175
+      }
+    },
+    {
+      "receivedAt": 179,
+      "device": "supply",
+      "type": "requested",
+      "payload": {
+        "store": "M2",
+        "kind": "short",
+        "count": 1,
+        "at": 174
+      }
+    },
+    {
+      "receivedAt": 198,
+      "device": "M2",
+      "type": "received",
+      "payload": {
+        "body": "c82",
+        "cycle": "W9",
+        "at": 196
+      }
+    }
+  ]
+}

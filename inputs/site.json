@@ -1,0 +1,66 @@
+{
+  "cups": {
+    "A7": {
+      "kind": "short",
+      "label": "T3",
+      "body": "c70",
+      "depositFen": 400
+    },
+    "A8": {
+      "kind": "tall",
+      "label": "T4",
+      "body": "c71",
+      "depositFen": 500
+    },
+    "A9": {
+      "kind": "short",
+      "label": "T3",
+      "body": "c30",
+      "retiredAt": 60
+    },
+    "A10": {
+      "kind": "short",
+      "label": "none",
+      "body": "c82",
+      "depositFen": 400
+    }
+  },
+  "lines": {
+    "L1": {
+      "kinds": [
+        "short",
+        "tall"
+      ],
+      "cleanSlots": 3,
+      "isolationSlots": 1,
+      "minWashS": 32
+    },
+    "L2": {
+      "kinds": [
+        "short"
+      ],
+      "cleanSlots": 4,
+      "isolationSlots": 2,
+      "minWashS": 39,
+      "travelS": 14
+    }
+  },
+  "stores": {
+    "M1": {
+      "counter": "R1",
+      "promised": 2,
+      "mustBy": 188
+    },
+    "M2": {
+      "counter": "R2",
+      "promised": 3,
+      "mustBy": 217
+    }
+  },
+  "program": {
+    "washReward": 3,
+    "autoRefundFen": 400,
+    "lostCupLimitFen": 500,
+    "reviewWindowS": 35
+  }
+}
