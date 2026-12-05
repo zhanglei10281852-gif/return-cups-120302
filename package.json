@@ -7,6 +7,8 @@
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "report": "node src/cli.mjs report",
+    "simulate": "node src/cli.mjs simulate all"
   }
 }
